@@ -1,5 +1,3 @@
-# Installation
-
 To quickly get started, simply download the [Latest Release](https://github.com/SaintNong/pseudocode/releases/latest) for your operating system here!
 
 ### Requirements
