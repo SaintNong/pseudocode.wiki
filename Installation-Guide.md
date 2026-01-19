@@ -8,7 +8,6 @@ To quickly get started, simply download the [Latest Release](https://github.com/
     - While not a strict requirement to *only* run scripts, the error codes and REPL rely on this feature.
 - For Syntax Highlighting and Snippets
     - [Visual Studio Code](https://code.visualstudio.com/download)
-    - [npm](https://www.npmjs.com/) for VSCode extension manager
 
 
 For other operating systems or if you want to contribute, you will need to head to our [manual compile instructions](#manually-compiling-the-interpreter).
