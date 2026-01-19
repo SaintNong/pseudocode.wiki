@@ -1,7 +1,7 @@
 ## Quick Start
 1. Download the [Latest Release](https://github.com/SaintNong/pseudocode/releases/latest) for your operating system. Then move the downloaded binary to a place accessible by your system's [PATH](https://en.wikipedia.org/wiki/PATH_(variable)).
 2. Install the [VSCode Extension](https://marketplace.visualstudio.com/items?itemName=SaintNong.scsa-pseudocode) by clicking the link or searching 'SCSA Pseudocode' on the extension marketplace.
-3. You are now ready to write and run pseudocode programs! Just run `scsa` from your terminal to access the interpreter.
+3. Simply run `scsa` from your terminal to access the interpreter!
 
 ### Requirements
 - Current **directly** supported operating systems (others likely still work):
@@ -12,8 +12,8 @@
 - For Syntax Highlighting and Snippets
     - [Visual Studio Code](https://code.visualstudio.com/download)
 
-
-For non direct support operating systems, or if you want to contribute, you will need to head to our [manual compile instructions](#manually-compiling-the-interpreter).
+> [!IMPORTANT]
+> For non direct support operating systems, or if you want to contribute, you will need to head to our [manual compile instructions](#manually-compiling-the-interpreter).
 
 
 ## Visual Studio Code Extension (Highly recommended)
@@ -25,7 +25,8 @@ For non direct support operating systems, or if you want to contribute, you will
 ## Manually compiling the Interpreter
 
 > [!NOTE]
-> This part is for people who want to contribute to the project, or have an operating system not already supported by our releases. Manually compiling the interpreter is not a requirement to use it.
+> This part is for people who want to contribute to the project, or have an operating system not already supported by our releases.
+> Manually compiling the interpreter is not a requirement to use it.
 
 #### This section requires
 - A C++ compiler with support for C++17
