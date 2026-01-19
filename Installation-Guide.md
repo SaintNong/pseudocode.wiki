@@ -1,7 +1,10 @@
-To quickly get started, simply download the [Latest Release](https://github.com/SaintNong/pseudocode/releases/latest) for your operating system here!
+## Quick Start
+1. Download the [Latest Release](https://github.com/SaintNong/pseudocode/releases/latest) for your operating system. Then move the downloaded binary to a place accessible by your system's [PATH](https://en.wikipedia.org/wiki/PATH_(variable)).
+2. Install the [VSCode Extension](https://marketplace.visualstudio.com/items?itemName=SaintNong.scsa-pseudocode) by clicking the link or searching 'SCSA Pseudocode' on the extension marketplace.
+3. You are now ready to write and run pseudocode programs! Just run `scsa` from your terminal to access the interpreter.
 
 ### Requirements
-- Current directly supported operating systems (others will likely still work):
+- Current **directly** supported operating systems (others likely still work):
     - Ubuntu 24.04+
     - Windows 10+
 - Terminal with [ANSI Colour Code](https://en.wikipedia.org/wiki/ANSI_escape_code) support
