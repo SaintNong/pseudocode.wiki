@@ -13,7 +13,7 @@
     - [Visual Studio Code](https://code.visualstudio.com/download)
 
 
-For other operating systems or if you want to contribute, you will need to head to our [manual compile instructions](#manually-compiling-the-interpreter).
+For non direct support operating systems, or if you want to contribute, you will need to head to our [manual compile instructions](#manually-compiling-the-interpreter).
 
 
 ## Visual Studio Code Extension (Highly recommended)
