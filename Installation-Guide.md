@@ -16,23 +16,9 @@ For other operating systems or if you want to contribute, you will need to head 
 
 ## Visual Studio Code Extension (Highly recommended)
 
-To enable syntax highlighting and snippets for the `.scsa` files you write:
-```bash
-# 1. Download the Project
-# You can download the zip file by clicking the green 'Code' button
-# on the repository if you do not have git
-git clone https://github.com/SaintNong/pseudocode.git
-cd pseudocode/vscode
+- For syntax highlighting and snippets it is recommended you download the compatible [VSCode Extension](https://marketplace.visualstudio.com/items?itemName=SaintNong.scsa-pseudocode)!
 
-# 2. Package the Extension
-# Package the extension (requires npm)
-# You will need to select 'yes' a few times
-npx vsce package
-
-# 3. Install the packaged extension file
-# Optionally you could just right click the file in VSCode and click Install
-code --install-extension *.vsix
-```
+- If you want take a look at what the extension is doing or package the extension yourself, you can check the `/vscode` folder in this repository.
 
 ## Manually compiling the Interpreter
 
